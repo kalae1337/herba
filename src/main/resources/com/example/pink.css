@@ -1,3 +1,13 @@
+/*
+* File: pink.css
+* Author: Dóra Boglárka
+* Copyright: 2026, Dóra Boglárka
+* Group: Szoft II N
+* Date: 2026-12-13
+* Github: https://github.com/kalae1337/
+* Licenc: MIT
+*/
+
 .root-pane {
     -fx-background-color: linear-gradient(to bottom right, #fff0f6, #ffd6e8);
     -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
@@ -61,3 +71,37 @@
 .table-row-cell:selected { -fx-background-color: #f783ac; }
 .table-cell              { -fx-text-fill: #4a1030; }
 .table-view .placeholder .label { -fx-text-fill: #a61e5c; }
+
+/* Alert / dialog */
+.pink-dialog {
+    -fx-background-color: linear-gradient(to bottom right, #fff0f6, #ffd6e8);
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 14px;
+}
+.pink-dialog .header-panel {
+    -fx-background-color: #ffc9de;
+    -fx-padding: 12 18;
+}
+.pink-dialog .header-panel .label {
+    -fx-text-fill: #861a4a;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.pink-dialog .content.label {
+    -fx-text-fill: #4a1030;
+    -fx-padding: 14 18;
+}
+.pink-dialog .button-bar {
+    -fx-padding: 8 14 14 14;
+}
+.pink-dialog .button-bar .button {
+    -fx-background-color: #d6336c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+.pink-dialog .button-bar .button:hover   { -fx-background-color: #c2255c; }
+.pink-dialog .button-bar .button:pressed { -fx-background-color: #a61e4d; }

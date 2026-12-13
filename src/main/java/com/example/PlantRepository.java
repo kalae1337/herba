@@ -1,3 +1,13 @@
+/*
+* File: PlantRepository.java
+* Author: Dóra Boglárka
+* Copyright: 2026, Dóra Boglárka
+* Group: Szoft II N
+* Date: 2026-12-13
+* Github: https://github.com/kalae1337/
+* Licenc: MIT
+*/
+
 package com.example;
 
 import java.util.ArrayList;
@@ -16,7 +26,10 @@ public class PlantRepository implements Repository {
         String json = client.get(URL);
 
         PlantResponse response = ResConvert.toObject(json, PlantResponse.class);
-        if(response.success){return response.data;}
+        if(response.success){
+            System.out.println(response);
+            return response.data;
+        }   
         return new ArrayList<>();
     }
     

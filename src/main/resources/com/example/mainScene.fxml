@@ -6,19 +6,19 @@
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.Pane?>
 
-<Pane styleClass="root-pane" stylesheets="@pink.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<Pane styleClass="root-pane" stylesheets="@pink.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/13" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mainSceneController">
    <children>
       <Label styleClass="title" layoutX="30.0" layoutY="22.0" text="♡ Plants" />
-      <TableView layoutX="30.0" layoutY="75.0" prefHeight="295.0" prefWidth="420.0">
+      <TableView fx:id="tableView" layoutX="30.0" layoutY="75.0" prefHeight="295.0" prefWidth="420.0">
         <columns>
-          <TableColumn prefWidth="80.0" text="ID" />
-          <TableColumn prefWidth="336.0" text="Name" />
+          <TableColumn fx:id="idCol" prefWidth="80.0" text="ID" />
+          <TableColumn fx:id="nameCol" prefWidth="336.0" text="Name" />
         </columns>
         <placeholder>
           <Label text="Nothing here yet ♡" />
         </placeholder>
       </TableView>
-      <Button layoutX="470.0" layoutY="75.0" prefWidth="100.0" mnemonicParsing="false" text="About" />
-      <Button styleClass="outline" layoutX="470.0" layoutY="125.0" prefWidth="100.0" mnemonicParsing="false" text="Exit" />
+      <Button fx:id="aboutButton" onAction="#onClickAbout" layoutX="470.0" layoutY="75.0" prefWidth="100.0" mnemonicParsing="false" text="About" />
+      <Button fx:id="exitButton" onAction="#onClickExit" styleClass="outline" layoutX="470.0" layoutY="125.0" prefWidth="100.0" mnemonicParsing="false" text="Exit" />
    </children>
 </Pane>
